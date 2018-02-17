@@ -1,0 +1,7 @@
+# Export Firefox Bookmarks
+Bookmarks can be exported in Firefox. These exported bookmarks serve as the basis for this plugin. The [help page from Mozilla](https://support.mozilla.org/en-US/kb/export-firefox-bookmarks-to-backup-or-transfer) will show you how to export your bookmarks. All you have todo now is, to save this bookmark file somewhere on your server, where Roundcube can access this file.  
+
+# Automatischer Bookmark Export
+A little less well known is that Firefox Bookmarks can also export automatically. How often you can configure this via the advanced settings in Firefox. Enter `about:config` in the address line of Firefox and confirm with <kbd>Enter</kbd>.  
+  
+In the filter line please enter **"bookmarks"** as search word to narrow down the entries. Important are now 2 entries, which have to be changed. The entry `browser.bookmarks.autoExportHTML` must be changed to **true**. This means that the bookmarks are automatically exported each time Firefox is closed. With the setting `browser.bookmarks.file` you determine where this file is saved and what the file should be called. For example, if you specify a UNC path here (for example,`\\192.168.130.1\rcfiles\bookmarks.html`), which is also readable by Roundcube, the bookmark file is automatically kept up to date. Alternatively you can synchronize the exported bookmarkfile with additional programs.
