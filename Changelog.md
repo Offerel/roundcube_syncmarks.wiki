@@ -1,3 +1,6 @@
+### v2.0.0
+- The bookmarks saved with DAVMarks AddOn (https://addons.mozilla.org/en-US/firefox/addon/davmarks/) are now supported. Change $config['bookmarks_path'] to the WebDAV url (foldername) to your WebDAV share and $config['bookmarks_filename'] to "bookmarks.json". For the username and password, the Roundcube credentials are used.
+
 ### v1.2.0
 - delete bookmarks with right-click
 - retrieve bookmark now via curl instead file_get_contents
