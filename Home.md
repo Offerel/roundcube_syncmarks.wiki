@@ -1,2 +1,2 @@
-# FFBookmarks Plugin
+# Roundcube Bookmarks Plugin
 With this plugin you can read your Firefox bookmarks within Roundcube. It is not necessary to synchronize the bookmarks via Firefox Sync, because you have direct access to the exported bookmark file.
