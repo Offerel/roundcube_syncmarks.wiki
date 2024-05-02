@@ -1,6 +1,13 @@
 # About
 With this plugin you can read your Firefox bookmarks within Roundcube. It is not necessary to synchronize the bookmarks via Firefox Sync, because you have direct access to the exported bookmark file.
 
+# Installation
+- Extract the downloaded archive into Roundcube’s plugin directory `<roundcube>/plugins/` and rename it to `ffbookmarks`.
+- Copy config.inc.php.dist to `config.inc.php`
+- Change `$config['bookmarks_path']` to the folder where your exported Firefox bookmarks file is saved. You can use %u for the Roundcube username.
+- Change `$config['bookmarks_filename']` to the filename of the bookmarks file.
+- Activate the plugin in /config/config.inc.php in the way that you add it to the active plugins array, like `$config['plugins'] = array('ffbookmarks');`
+
 # FAQ
 ## Export Firefox Bookmarks
 Bookmarks can be exported in Firefox. These exported bookmarks serve as the basis for this plugin. The [help page from Mozilla](https://support.mozilla.org/en-US/kb/export-firefox-bookmarks-to-backup-or-transfer) will show you how to export your bookmarks. All you have todo now is, to save this bookmark file somewhere on your server, where Roundcube can access this file. As an alternative, you can use my new [DAVMarks Firefox AddOn](https://addons.mozilla.org/en-US/firefox/addon/davmarks/) and configure the plugin for the Addon.
