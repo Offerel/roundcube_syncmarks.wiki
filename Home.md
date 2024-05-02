@@ -9,7 +9,7 @@ With this plugin you can read your Firefox bookmarks within Roundcube. It is not
 - Activate the plugin in /config/config.inc.php in the way that you add it to the active plugins array, like `$config['plugins'] = array('ffbookmarks');`
 
 # Issues
-For issue reporting, please use the issue tracker at [Codeberg.org](https://codeberg.org/Offerel/roundcube_storage/issues). I have disabled the issue tracker on GitHub.com
+For issue reporting, please use the issue tracker at [Codeberg.org](https://codeberg.org/Offerel/roundcube_syncmarks/issues). I have disabled the issue tracker on GitHub.com
 
 ## How to report bugs
 If the plugin does not work as expected, the error should be reported here as a issue. I will then try to fix the problem. However, I need your help to find the cause of the problem. Important are especially the different log files.
