@@ -8,6 +8,19 @@ With this plugin you can read your Firefox bookmarks within Roundcube. It is not
 - Change `$config['bookmarks_filename']` to the filename of the bookmarks file.
 - Activate the plugin in /config/config.inc.php in the way that you add it to the active plugins array, like `$config['plugins'] = array('ffbookmarks');`
 
+# Issues
+For issue reporting, please use the issue tracker at [Codeberg.org](https://codeberg.org/Offerel/roundcube_storage/issues). I have disabled the issue tracker on GitHub.com
+
+## How to report bugs
+If the plugin does not work as expected, the error should be reported here as a issue. I will then try to fix the problem. However, I need your help to find the cause of the problem. Important are especially the different log files.
+
+- Mainly I need the output of the browser's **webconsole**.  In most browsers under Windows, you can access it by pressing the <kbd>F12</kbd> key, please tell me all listed errors and warnings.
+- The output of the **Roundcube error log** file is also useful. Please attach this to the issue. Remove any confidential text
+- Sometimes the issue depends more at the server configuration. Helpful in these cases are the two logfiles of the webserver: **error.log** and **access.log**
+- There is also a separate PHP Logfile. Please attach this file also to the issue
+
+Please also note that I can only give very limited tips and advice on server configuration.
+
 # FAQ
 ## Export Firefox Bookmarks
 Bookmarks can be exported in Firefox. These exported bookmarks serve as the basis for this plugin. The [help page from Mozilla](https://support.mozilla.org/en-US/kb/export-firefox-bookmarks-to-backup-or-transfer) will show you how to export your bookmarks. All you have todo now is, to save this bookmark file somewhere on your server, where Roundcube can access this file. As an alternative, you can use my new [DAVMarks Firefox AddOn](https://addons.mozilla.org/en-US/firefox/addon/davmarks/) and configure the plugin for the Addon.
